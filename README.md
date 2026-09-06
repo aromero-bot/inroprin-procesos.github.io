@@ -1,3 +1,4 @@
-# inroprin-procesos.github.io
+# Ingeniería Comercial — Ruway
 
-  Quechua: hacer, ejecutar, realizar o obrar
+Página con terminología, procesos y plantillas para los distintos proyectos.
+Quechua: hacer, ejecutar, realizar o obrar.
